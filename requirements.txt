@@ -1,0 +1,10 @@
+# Tools and library that i used in my project
+pandas
+numpy
+matplotlib
+seaborn
+folium
+scikit-learn
+sqlite3
+dash
+plotly
